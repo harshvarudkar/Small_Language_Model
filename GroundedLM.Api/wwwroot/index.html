@@ -1,0 +1,180 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Small Language Model</title>
+    <style>
+        :root {
+            --primary-color: #4A90E2;
+            --bg-light: #f5f7fa;
+            --text-color: #333;
+            --card-bg: #fff;
+            --card-shadow: rgba(0,0,0,0.1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 600px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 0.75rem;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            resize: vertical;
+            transition: border-color .2s;
+        }
+
+            textarea:focus {
+                border-color: var(--primary-color);
+                outline: none;
+            }
+
+        button {
+            display: block;
+            width: 100%;
+            background-color: var(--primary-color);
+            color: #fff;
+            border: none;
+            padding: 0.75rem;
+            font-size: 1rem;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color .2s;
+        }
+
+            button:hover {
+                background-color: #357ABD;
+            }
+
+        #output {
+            margin-top: 2rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            padding: 1rem;
+            border-radius: 4px;
+            box-shadow: 0 2px 4px var(--card-shadow);
+            margin-bottom: 1rem;
+        }
+
+            .card h2 {
+                font-size: 1.1rem;
+                margin-bottom: 0.5rem;
+                color: var(--primary-color);
+            }
+
+            .card p {
+                line-height: 1.5;
+            }
+
+        .evidence {
+            list-style-type: disc;
+            margin: 0.5rem 0 0 1.25rem;
+        }
+
+            .evidence li {
+                margin-bottom: 0.5rem;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Small Language Model</h1>
+
+        <div class="form-group">
+            <textarea id="prompt" placeholder="Type your prompt…"></textarea>
+        </div>
+        <button onclick="generate()">Generate</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+        async function generate() {
+            const prompt = document.getElementById("prompt").value;
+            if (!prompt.trim()) {
+                alert("Please enter a prompt.");
+                return;
+            }
+
+            const resp = await fetch("/api/generation", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ prompt })
+            });
+
+            if (!resp.ok) {
+                alert("Error: " + await resp.text());
+                return;
+            }
+
+            const data = await resp.json();
+            const out = document.getElementById("output");
+            out.innerHTML = "";
+
+            // Result card
+            const resultCard = document.createElement("div");
+            resultCard.className = "card";
+            const title = document.createElement("h2");
+            title.textContent = data.abstained ? "Abstained" : "Result";
+            resultCard.appendChild(title);
+
+            const text = document.createElement("p");
+            text.textContent = data.abstained
+                ? "Unable to generate without risking hallucination."
+                : data.text;
+            resultCard.appendChild(text);
+            out.appendChild(resultCard);
+
+            // Evidence card
+            if (data.evidence && data.evidence.length) {
+                const evidenceCard = document.createElement("div");
+                evidenceCard.className = "card";
+                const evTitle = document.createElement("h2");
+                evTitle.textContent = "Response";
+                evidenceCard.appendChild(evTitle);
+
+                const ul = document.createElement("ul");
+                ul.className = "evidence";
+                data.evidence.forEach(e => {
+                    const li = document.createElement("li");
+                    li.textContent = e;
+                    ul.appendChild(li);
+                });
+                evidenceCard.appendChild(ul);
+                out.appendChild(evidenceCard);
+            }
+        }
+    </script>
+</body>
+</html>

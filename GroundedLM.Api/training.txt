@@ -1,0 +1,111 @@
+<s> the novel coronavirus sars cov 2 was first identified in wuhan china in late 2019 . </s>
+<s> covid 19 is primarily transmitted through respiratory droplets and close contact . </s>
+<s> asymptomatic individuals can still spread the virus to others . </s>
+<s> common symptoms include fever cough fatigue and loss of smell or taste . </s>
+<s> the incubation period typically ranges from 2 to 14 days . </s>
+<s> pcr tests detect viral genetic material using laboratory amplification . </s>
+<s> rapid antigen tests identify specific proteins from the virus . </s>
+<s> wearing masks reduces the spread of infectious respiratory particles . </s>
+<s> maintaining a distance of at least one meter lowers transmission risk . </s>
+<s> good hand hygiene involves washing hands for at least 20 seconds with soap . </s>
+<s> ventilation improves indoor air quality and reduces aerosol concentration . </s>
+<s> vaccination helps protect individuals from severe illness hospitalization and death . </s>
+<s> mrna vaccines use lipid nanoparticles to deliver genetic instructions . </s>
+<s> viral vector vaccines use a modified harmless virus to deliver spike protein genes . </s>
+<s> booster doses enhance immunity against emerging variants . </s>
+<s> the delta variant showed increased transmissibility compared to earlier strains . </s>
+<s> the omicron variant contains many mutations in the spike protein . </s>
+<s> antiviral drugs can reduce viral replication in infected patients . </s>
+<s> corticosteroids may help severe covid 19 patients by reducing inflammation . </s>
+<s> oxygen therapy is provided to patients with low blood oxygen levels . </s>
+<s> long covid refers to symptoms lasting weeks or months after initial infection . </s>
+<s> fatigue and brain fog are common long covid symptoms . </s>
+<s> vaccination campaigns began globally in early 2021 . </s>
+<s> contact tracing helps identify people who may have been exposed to the virus . </s>
+<s> isolation separates infected individuals from healthy ones . </s>
+<s> quarantine restricts movement of people who may have been exposed . </s>
+<s> international travel can introduce new variants to different regions . </s>
+<s> genome sequencing helps track mutations in the virus . </s>
+<s> mask mandates were implemented in many countries during peaks of transmission . </s>
+<s> social distancing guidelines changed as more evidence became available . </s>
+<s> disinfecting frequently touched surfaces reduces the risk of fomite transmission . </s>
+<s> ultraviolet light can inactivate viruses on certain surfaces . </s>
+<s> herd immunity occurs when enough people are immune to slow the spread . </s>
+<s> severe acute respiratory syndrome coronavirus 1 caused an outbreak in 2003 . </s>
+<s> middle east respiratory syndrome was first reported in saudi arabia in 2012 . </s>
+<s> some coronaviruses cause only mild common cold symptoms . </s>
+<s> pandemic preparedness plans include stockpiling medical supplies . </s>
+<s> global cooperation is important during health crises . </s>
+<s> scientific research informs public health policy decisions . </s>
+<s> misinformation can hinder pandemic response efforts . </s>
+<s> vaccines undergo rigorous safety and efficacy testing before approval . </s>
+<s> clinical trials are conducted in multiple phases . </s>
+<s> placebo controlled trials help determine a vaccine effectiveness . </s>
+<s> breakthrough infections can occur but are usually less severe . </s>
+<s> immunity can wane over time requiring booster shots . </s>
+<s> different variants may partially evade immune protection . </s>
+<s> hybrid immunity comes from both infection and vaccination . </s>
+<s> serology tests detect antibodies in the blood . </s>
+<s> t cells and b cells are important parts of the immune system . </s>
+<s> antiviral resistance can develop if drugs are overused . </s>
+<s> population density can influence transmission rates . </s>
+<s> seasonal changes may affect virus spread patterns . </s>
+<s> certain comorbidities increase the risk of severe disease . </s>
+<s> elderly individuals are more vulnerable to complications . </s>
+<s> children usually experience milder symptoms than adults . </s>
+<s> pregnant women are at higher risk for severe illness . </s>
+<s> variants are named using greek letters by the who . </s>
+<s> vaccine equity remains a global challenge . </s>
+<s> supply chain disruptions can delay vaccine distribution . </s>
+<s> cold chain storage is required for some vaccines . </s>
+<s> health care workers are prioritized for vaccination . </s>
+<s> outbreak modeling can help forecast case trends . </s>
+<s> flattening the curve reduces pressure on health systems . </s>
+<s> telemedicine expanded rapidly during the pandemic . </s>
+<s> mental health support is important during lockdowns . </s>
+<s> exercise and a balanced diet contribute to overall health . </s>
+<s> public compliance with health measures varies across regions . </s>
+<s> clear communication builds public trust in health authorities . </s>
+<s> adaptive policy making responds to changing circumstances . </s>
+<s> wastewater monitoring can detect virus presence in communities . </s>
+<s> certain animals can be infected with sars cov 2 . </s>
+<s> research into animal reservoirs is ongoing . </s>
+<s> zoonotic diseases jump from animals to humans . </s>
+<s> climate change can influence the emergence of infectious diseases . </s>
+<s> international organizations coordinate pandemic response efforts . </s>
+<s> economic impacts of pandemics can be severe and long lasting . </s>
+<s> small businesses faced financial challenges during lockdowns . </s>
+<s> remote work became common for many office jobs . </s>
+<s> schools adapted to online learning platforms . </s>
+<s> digital tools facilitated contactless payments and services . </s>
+<s> misinformation on social media spread rapidly . </s>
+<s> fact checking organizations counter false claims . </s>
+<s> community engagement supports successful public health campaigns . </s>
+<s> local leaders can influence compliance with guidelines . </s>
+<s> multidisciplinary teams contribute to effective outbreak control . </s>
+<s> vaccines protect both individuals and the wider community . </s>
+<s> vaccination reduces the chance of virus mutation . </s>
+<s> genomic surveillance remains important after peak transmission . </s>
+<s> natural disasters can complicate pandemic response . </s>
+<s> humanitarian aid may be needed during complex emergencies . </s>
+<s> trust between countries improves resource sharing . </s>
+<s> medical research funding increases during global health threats . </s>
+<s> preparedness exercises simulate outbreak scenarios . </s>
+<s> ethical guidelines govern human subject research . </s>
+<s> equitable access to treatments is a moral priority . </s>
+<s> pharmacovigilance monitors the safety of approved drugs . </s>
+<s> laboratory biosafety procedures prevent accidental release of pathogens . </s>
+<s> scientists publish findings in peer reviewed journals . </s>
+<s> open data sharing accelerates research progress . </s>
+<s> public health emergencies require coordinated logistics . </s>
+<s> real time data dashboards track cases and hospitalizations . </s>
+<s> adaptive clinical management improves patient outcomes . </s>
+<s> antibody levels may correlate with protection against infection . </s>
+<s> spike protein is the main target for most covid 19 vaccines . </s>
+<s> mutations in the spike protein can alter virus transmissibility . </s>
+<s> oral antiviral pills offer convenient treatment options . </s>
+<s> monoclonal antibodies can neutralize the virus . </s>
+<s> pandemic fatigue describes reduced compliance over time . </s>
+<s> rapid response teams deploy to outbreak hotspots . </s>
+<s> training health workers strengthens health systems . </s>
+<s> investing in primary care increases resilience to future threats . </s>
